@@ -1,0 +1,192 @@
+
+16:24:51.284 [debug] handled notification client -> server textDocument/didChange in 284µs
+
+16:24:51.405 id=78 [debug] handled request client -> server textDocument/documentSymbol in 18ms
+
+16:24:51.409 id=79 [debug] handled request client -> server textDocument/documentSymbol in 22ms
+
+16:24:53.811 [debug] handled notification client -> server $/cancelRequest in 2ms
+
+16:24:55.443 [debug] handled notification client -> server $/cancelRequest in 2ms
+
+16:24:55.956 [debug] handled notification client -> server $/cancelRequest in 665µs
+
+16:24:58.166 [debug] handled notification client -> server textDocument/didChange in 190µs
+
+16:24:58.293 id=83 [debug] handled request client -> server textDocument/documentSymbol in 27ms
+
+16:24:58.299 id=84 [debug] handled request client -> server textDocument/documentSymbol in 32ms
+
+16:24:58.946 [debug] handled notification client -> server textDocument/didSave in 13ms
+
+16:24:59.272 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 871µs
+
+16:24:59.857 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:25:00.271 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:25:01.467 [debug] handled notification client -> server textDocument/didChange in 311µs
+
+16:25:01.589 id=87 [debug] handled request client -> server textDocument/documentSymbol in 22ms
+
+16:25:01.593 id=88 [debug] handled request client -> server textDocument/documentSymbol in 18ms
+
+16:25:02.249 [debug] handled notification client -> server textDocument/didSave in 13ms
+
+16:25:02.576 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 1ms
+
+16:25:03.582 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:25:04.813 id=90 [debug] handled request client -> server textDocument/hover in 1014ms
+
+16:25:06.565 [debug] handled notification client -> server $/cancelRequest in 807µs
+
+16:25:07.286 [debug] handled notification client -> server $/cancelRequest in 2ms
+
+16:25:07.796 [debug] handled notification client -> server $/cancelRequest in 2ms
+
+16:25:08.321 [debug] handled notification client -> server $/cancelRequest in 3ms
+
+16:25:09.502 [debug] handled notification client -> server $/cancelRequest in 2ms
+
+16:25:12.815 [debug] handled notification client -> server $/cancelRequest in 663µs
+
+16:25:13.576 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:25:14.605 [debug] handled notification client -> server textDocument/didChange in 577µs
+
+16:25:14.734 id=98 [debug] handled request client -> server textDocument/documentSymbol in 27ms
+
+16:25:14.738 id=99 [debug] handled request client -> server textDocument/documentSymbol in 20ms
+
+16:25:15.386 [debug] handled notification client -> server textDocument/didSave in 13ms
+
+16:25:15.715 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 1ms
+
+16:25:16.654 [debug] handled notification client -> server textDocument/didChange in 269µs
+
+16:25:16.782 id=100 [debug] handled request client -> server textDocument/documentSymbol in 24ms
+
+16:25:16.786 id=101 [debug] handled request client -> server textDocument/documentSymbol in 27ms
+
+16:25:17.225 [debug] handled notification client -> server textDocument/didChange in 415µs
+
+16:25:17.351 id=102 [debug] handled request client -> server textDocument/documentSymbol in 24ms
+
+16:25:17.355 id=103 [debug] handled request client -> server textDocument/documentSymbol in 28ms
+
+16:25:18.005 [debug] handled notification client -> server textDocument/didSave in 12ms
+
+16:25:18.334 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 477µs
+
+16:25:19.379 [debug] handled notification client -> server textDocument/didChange in 558µs
+
+16:25:19.496 id=104 [debug] handled request client -> server textDocument/documentSymbol in 16ms
+
+16:25:19.499 id=105 [debug] handled request client -> server textDocument/documentSymbol in 13ms
+
+16:25:19.843 [debug] handled notification client -> server textDocument/didChange in 946µs
+
+16:25:19.969 id=106 [debug] handled request client -> server textDocument/documentSymbol in 27ms
+
+16:25:19.973 id=107 [debug] handled request client -> server textDocument/documentSymbol in 30ms
+
+16:25:20.611 [debug] handled notification client -> server textDocument/didChange in 415µs
+
+16:25:20.739 id=108 [debug] handled request client -> server textDocument/documentSymbol in 28ms
+
+16:25:20.743 id=109 [debug] handled request client -> server textDocument/documentSymbol in 19ms
+
+16:25:21.393 [debug] handled notification client -> server textDocument/didSave in 13ms
+
+16:25:21.720 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 450µs
+
+16:25:51.323 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 4ms
+
+16:25:51.914 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 43ms
+
+16:25:58.333 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:25:59.284 [debug] handled notification client -> server $/cancelRequest in 2ms
+
+16:25:59.729 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:26:01.702 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:26:02.095 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:26:02.564 [debug] handled notification client -> server $/cancelRequest in 2ms
+
+16:26:03.757 [debug] handled notification client -> server textDocument/didChange in 563µs
+
+16:26:03.886 id=116 [debug] handled request client -> server textDocument/documentSymbol in 27ms
+
+16:26:03.890 id=117 [debug] handled request client -> server textDocument/documentSymbol in 22ms
+
+16:26:04.524 [debug] handled notification client -> server textDocument/didSave in 9ms
+
+16:26:04.858 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 870µs
+
+16:26:08.618 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 1015ms
+
+16:26:09.451 id=118 [debug] handled request client -> server textDocument/hover in 1014ms
+
+16:26:11.063 [debug] handled notification client -> server $/cancelRequest in 211µs
+
+16:26:32.783 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:26:35.434 id=121 [debug] handled request client -> server textDocument/hover in 1017ms
+
+16:26:36.374 [debug] handled notification client -> server $/cancelRequest in 1ms
+
+16:26:37.727 [debug] handled notification client -> server textDocument/didChange in 640µs
+
+16:26:37.856 id=123 [debug] handled request client -> server textDocument/documentSymbol in 30ms
+
+16:26:37.860 id=124 [debug] handled request client -> server textDocument/documentSymbol in 33ms
+
+16:26:38.500 [debug] handled notification client -> server textDocument/didSave in 9ms
+
+16:26:38.826 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 401µs
+
+16:26:39.620 [debug] handled notification client -> server textDocument/didChange in 269µs
+
+16:26:39.738 id=125 [debug] handled request client -> server textDocument/documentSymbol in 14ms
+
+16:26:39.741 id=126 [debug] handled request client -> server textDocument/documentSymbol in 13ms
+
+16:26:40.258 [debug] handled notification client -> server textDocument/didChange in 741µs
+
+16:26:40.384 id=127 [debug] handled request client -> server textDocument/documentSymbol in 27ms
+
+16:26:40.389 id=128 [debug] handled request client -> server textDocument/documentSymbol in 20ms
+
+16:26:41.036 [debug] handled notification client -> server textDocument/didSave in 12ms
+
+16:26:41.366 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 539µs
+
+16:26:42.458 [debug] handled notification client -> server textDocument/didChange in 555µs
+
+16:26:42.589 id=129 [debug] handled request client -> server textDocument/documentSymbol in 25ms
+
+16:26:42.593 id=130 [debug] handled request client -> server textDocument/documentSymbol in 20ms
+
+16:26:43.153 [debug] handled notification client -> server textDocument/didChange in 684µs
+
+16:26:43.279 id=131 [debug] handled request client -> server textDocument/documentSymbol in 27ms
+
+16:26:43.283 id=132 [debug] handled request client -> server textDocument/documentSymbol in 20ms
+
+16:26:43.928 [debug] handled notification client -> server textDocument/didSave in 12ms
+
+16:26:44.259 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 571µs
+
+16:26:55.282 [debug] handled notification client -> server textDocument/didChange in 576µs
+
+16:26:55.413 id=133 [debug] handled request client -> server textDocument/documentSymbol in 31ms
+
+16:26:55.418 id=134 [debug] handled request client -> server textDocument/documentSymbol in 23ms
+
+16:26:56.059 [debug] handled notification client -> server textDocument/didSave in 13ms
+
+16:26:56.378 [debug] handled notification client -> server workspace/didChangeWatchedFiles in 530µs
